@@ -2,6 +2,19 @@
 
 > 截图 → AI 增强 → PDF 归档，三步搞定模糊课件
 
+## 快速下载
+
+无须安装 Python 环境，直接下载 exe 即可使用：
+
+[**下载 exe → Releases 页面**](https://github.com/clchen631/SnapEnhance/releases)
+
+| 文件 | 大小 | 说明 |
+|------|------|------|
+| `SnapEnhance.exe` | ~58 MB | 绿色便携版，下载即用 |
+| `SnapEnhance_Setup.exe` | ~58 MB | 安装包版 |
+
+> 首次启动需配置夸克 API 密钥，设置向导会引导你完成。
+
 ## 为什么做这个
 
 老师上课不给 PPT，学校的录播平台会把教室电脑画面截下来当作"PPT"上传，但它既**没法导出**，又**糊得看不清**。
@@ -52,7 +65,9 @@
 4. **批量增强** → 点击「开始批量清晰」，等待处理完成
 5. **生成 PDF** → 点击「生成 PDF」，选择文件名，完成
 
-## 安装与运行
+## 从源码运行
+
+如果需要自行打包或二次开发：
 
 ### 环境要求
 
@@ -71,7 +86,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-### 打包为 exe
+### 自行打包为 exe
 
 ```bash
 pip install pyinstaller
